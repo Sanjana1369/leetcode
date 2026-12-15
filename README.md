@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Sanjana1369/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Sanjana1369/leetcode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Sanjana1369/leetcode/tree/master/0202-happy-number) |
 ## Linked List
 |  |
 | ------- |
@@ -26,16 +27,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/Sanjana1369/leetcode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/Sanjana1369/leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Sanjana1369/leetcode/tree/master/0143-reorder-list) |
+| [0202-happy-number](https://github.com/Sanjana1369/leetcode/tree/master/0202-happy-number) |
 | [0295-find-median-from-data-stream](https://github.com/Sanjana1369/leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0876-middle-of-the-linked-list](https://github.com/Sanjana1369/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sanjana1369/leetcode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Sanjana1369/leetcode/tree/master/0202-happy-number) |
 ## Math
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sanjana1369/leetcode/tree/master/0002-add-two-numbers) |
+| [0202-happy-number](https://github.com/Sanjana1369/leetcode/tree/master/0202-happy-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Sanjana1369/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
