@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Sanjana1369/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Sanjana1369/leetcode/tree/master/0141-linked-list-cycle) |
 ## Linked List
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Sanjana1369/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0542-01-matrix](https://github.com/Sanjana1369/leetcode/tree/master/0542-01-matrix) |
 ## Dynamic Programming
 |  |
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Sanjana1369/leetcode/tree/master/0295-find-median-from-data-stream) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Sanjana1369/leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
