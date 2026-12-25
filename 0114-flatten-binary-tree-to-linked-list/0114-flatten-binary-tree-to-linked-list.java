@@ -15,19 +15,18 @@
  */
 class Solution {
     public void flatten(TreeNode root) {
-    
-        while(root != null){
-            if(root.left != null){
-                TreeNode subtree = root.right;
-                root.right = root.left;
-                root.left = null;
-                TreeNode current = root.right;
-                while(current.right != null){
-                    current = current.right;
-                }
-                current.right = subtree;
+    while(root != null){
+        if(root.left != null){
+            TreeNode subtree = root.right;
+            root.right = root.left;
+            root.left = null;
+            TreeNode current = root.right;
+            while(current.right != null){
+                current = current.right;
             }
-            root = root.right;
+            current.right = subtree;
         }
+        root = root.right;
+    }
     }
 }
