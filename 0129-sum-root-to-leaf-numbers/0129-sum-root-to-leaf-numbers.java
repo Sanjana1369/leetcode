@@ -15,18 +15,18 @@
  */
 class Solution {
     public int sumNumbers(TreeNode root) {
-        if(root == null){
-            return 0;
+      if(root == null){
+        return 0;
+      }
+      return helper(root, 0);
         }
-        return helper(root, 0);
-    }
-    public int helper(TreeNode root, int currentNumber){
-        if(root == null){
-            return 0;
+        public int helper(TreeNode root, int currentNumber){
+            if(root == null){
+                return 0;
+            }
+            if(root.left == null && root.right == null){
+                return currentNumber * 10 + root.val;
+            }
+            return helper(root.left, currentNumber * 10 + root.val) + helper(root.right, currentNumber * 10 + root.val);
         }
-        if(root.left == null && root.right == null){
-            return currentNumber * 10 + root.val;
-        }
-        return helper(root.left, currentNumber * 10 + root.val) + helper(root.right, currentNumber * 10 + root.val);
-    }
 }
