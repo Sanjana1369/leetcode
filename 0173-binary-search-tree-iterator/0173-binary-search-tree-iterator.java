@@ -16,23 +16,23 @@
 class BSTIterator {
     Stack<TreeNode> stack;
     public BSTIterator(TreeNode root) {
-        stack = new Stack<>();
-        pushAll(root);
+       stack = new Stack<>();
+       pushAll(root);
     }
-    private void pushAll(TreeNode node){{
-        while(node != null){
-            stack.push(node);
-            node = node.left;
-        }
-    }}
+    private void pushAll(TreeNode node){
+       while(node != null){
+        stack.push(node);
+        node = node.left;
+       }
+    }
     
     public int next() {
-        TreeNode node = stack.pop();
-        int result = node.val;
-        if(node.right != null){
-            pushAll(node.right);
-        }
-        return result;
+       TreeNode node = stack.pop();
+       int result = node.val;
+       if(node.right != null){
+        pushAll(node.right);
+       }
+       return result;
     }
     
     public boolean hasNext() {
