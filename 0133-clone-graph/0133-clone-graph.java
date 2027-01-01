@@ -20,27 +20,26 @@ class Node {
 
 class Solution {
     public Node cloneGraph(Node node) {
-        if(node == null){
-            return null;
-        }
-        HashMap<Node, Node> map = new HashMap<>();
-        Queue<Node> queue = new LinkedList<>();
-        Node clone = new Node(node.val);
-        map.put(node, clone);
-        queue.offer(node);
-        while(!queue.isEmpty()){
-            Node current = queue.poll();
-            for(int i = 0; i < current.neighbors.size(); i++){
-                Node neighbour = current.neighbors.get(i);
-                if(!map.containsKey(neighbour)){
-                    Node newNode = new Node(neighbour.val);
-                    map.put(neighbour, newNode);
-                    queue.offer(neighbour);
-                }
-                map.get(current).neighbors.add(map.get(neighbour));
+      if(node == null){
+        return null;
+      }
+      HashMap<Node, Node> map = new HashMap<>();
+      Queue<Node> queue = new LinkedList<>();
+      Node clone = new Node(node.val);
+      map.put(node, clone);
+      queue.offer(node);
+      while(!queue.isEmpty()){
+        Node current = queue.poll();
+        for(int i = 0; i < current.neighbors.size(); i++){
+            Node neighbour = current.neighbors.get(i);
+            if(!map.containsKey(neighbour)){
+                Node newNode = new Node(neighbour.val);
+                map.put(neighbour, newNode);
+                queue.offer(neighbour);
             }
+            map.get(current).neighbors.add(map.get(neighbour));
         }
+      }
         return clone;
-
     }
 }
